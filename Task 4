@@ -4,7 +4,7 @@
   "metadata": {
     "colab": {
       "provenance": [],
-      "authorship_tag": "ABX9TyN5lqCN+epSfDs5FCwDTVmj",
+      "authorship_tag": "ABX9TyMMKi9jDN06T5MOZqAR9OCj",
       "include_colab_link": true
     },
     "kernelspec": {
@@ -28,7 +28,7 @@
     },
     {
       "cell_type": "code",
-      "execution_count": 1,
+      "execution_count": null,
       "metadata": {
         "colab": {
           "base_uri": "https://localhost:8080/"
@@ -62,15 +62,15 @@
         "\n",
         "    else:\n",
         "       return b\n",
-        "       num1=int(input(\"Enter a Number1: \"))\n",
-        "       num2=int(input(\"Enter a Number2: \"))\n",
+        "       num1=4\n",
+        "       num2=5\n",
         "       result=large(num1,num2)\n",
         "       print(\"Largest Number: \",result)"
       ],
       "metadata": {
         "id": "4dWfXVdxQWIa"
       },
-      "execution_count": 2,
+      "execution_count": 7,
       "outputs": []
     },
     {
