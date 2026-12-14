@@ -1,0 +1,112 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyN5lqCN+epSfDs5FCwDTVmj",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/karthikadevendran33/Value-Added-Course/blob/main/Task%204\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 1,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Rjoe0Acz_C6F",
+        "outputId": "aff5f0a1-ee39-4597-f8b9-232b53640f6c"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Square =  25\n"
+          ]
+        }
+      ],
+      "source": [
+        "def square(x):\n",
+        "   return x*x;\n",
+        "n=5\n",
+        "result=square(n)\n",
+        "print(\"Square = \",result)"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "def large(a,b):\n",
+        "    if(a>b):\n",
+        "       return a\n",
+        "\n",
+        "    else:\n",
+        "       return b\n",
+        "       num1=int(input(\"Enter a Number1: \"))\n",
+        "       num2=int(input(\"Enter a Number2: \"))\n",
+        "       result=large(num1,num2)\n",
+        "       print(\"Largest Number: \",result)"
+      ],
+      "metadata": {
+        "id": "4dWfXVdxQWIa"
+      },
+      "execution_count": 2,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "try:\n",
+        "  num1=int(input(\"Enter a Number1: \"))\n",
+        "  num2=int(input(\"Enter a Number2: \"))\n",
+        "  result=num1/num2\n",
+        "\n",
+        "  print(\"Division: \",result)\n",
+        "except ZeroDivisionError:\n",
+        "  print(\"Error: Cannot divide by zero\")"
+      ],
+      "metadata": {
+        "id": "Z3CwBOtpA-b5"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "try:\n",
+        "  num=int(input(\"Enter a Number: \"))\n",
+        "  result=int(num)\n",
+        "\n",
+        "  print(\"Integer value: \",result)\n",
+        "except ValueError:\n",
+        "  print(\"Error: Please enter a valid integer\")"
+      ],
+      "metadata": {
+        "id": "Xm5bT5X3C__S"
+      },
+      "execution_count": null,
+      "outputs": []
+    }
+  ]
+}
